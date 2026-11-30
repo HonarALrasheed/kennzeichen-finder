@@ -32,12 +32,10 @@
       "LH-M 35",
       "LH-M 83",
       "LH-N 68",
-      "LH-O 62",
       "LH-O 87",
       "LH-Q 42",
       "LH-Q 95",
       "LH-Q 97",
-      "LH-S 97",
       "LH-U 12",
       "LH-U 19",
       "LH-U 41",
@@ -54,7 +52,7 @@
       "LH-Y 65",
       "LH-Y 76"
     ],
-    "total": 36
+    "total": 34
   },
   "Motorrad Lüdinghausen": {
     "plates": [
@@ -73,12 +71,10 @@
       "LH-M 35",
       "LH-M 83",
       "LH-N 68",
-      "LH-O 62",
       "LH-O 87",
       "LH-Q 42",
       "LH-Q 95",
       "LH-Q 97",
-      "LH-S 97",
       "LH-U 12",
       "LH-U 19",
       "LH-U 41",
@@ -95,6 +91,6 @@
       "LH-Y 65",
       "LH-Y 76"
     ],
-    "total": 36
+    "total": 34
   }
 }
