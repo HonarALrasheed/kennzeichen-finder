@@ -18,7 +18,6 @@
   "Auto Lüdinghausen": {
     "plates": [
       "LH-C 51",
-      "LH-C 68",
       "LH-C 78",
       "LH-C 80",
       "LH-G 19",
@@ -49,12 +48,11 @@
       "LH-Y 65",
       "LH-Y 76"
     ],
-    "total": 31
+    "total": 30
   },
   "Motorrad Lüdinghausen": {
     "plates": [
       "LH-C 51",
-      "LH-C 68",
       "LH-C 78",
       "LH-C 80",
       "LH-G 19",
@@ -85,6 +83,6 @@
       "LH-Y 65",
       "LH-Y 76"
     ],
-    "total": 31
+    "total": 30
   }
 }
