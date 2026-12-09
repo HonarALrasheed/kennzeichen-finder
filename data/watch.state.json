@@ -8,8 +8,12 @@
     "total": 3
   },
   "Auto Münster": {
-    "plates": [],
-    "total": 0
+    "plates": [
+      "MS-QC 8",
+      "MS-QW 9",
+      "MS-WQ 6"
+    ],
+    "total": 3
   },
   "Auto Lüdinghausen": {
     "plates": [
@@ -17,7 +21,6 @@
       "LH-C 78",
       "LH-C 80",
       "LH-G 19",
-      "LH-G 44",
       "LH-G 52",
       "LH-G 83",
       "LH-G 89",
@@ -44,7 +47,7 @@
       "LH-Y 65",
       "LH-Y 76"
     ],
-    "total": 30
+    "total": 29
   },
   "Motorrad Lüdinghausen": {
     "plates": [
@@ -52,7 +55,6 @@
       "LH-C 78",
       "LH-C 80",
       "LH-G 19",
-      "LH-G 44",
       "LH-G 52",
       "LH-G 83",
       "LH-G 89",
@@ -79,6 +81,6 @@
       "LH-Y 65",
       "LH-Y 76"
     ],
-    "total": 30
+    "total": 29
   }
 }
