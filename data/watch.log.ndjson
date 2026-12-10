@@ -179,3 +179,5 @@
 {"at":"2026-12-09T19:56:16.029Z","target":"Auto Münster","appeared":["MS-QC 8","MS-QW 9","MS-WQ 6"],"gone":[],"total":3}
 {"at":"2026-12-09T19:56:37.870Z","target":"Auto Lüdinghausen","appeared":[],"gone":["LH-G 44"],"total":29}
 {"at":"2026-12-09T19:56:46.245Z","target":"Motorrad Lüdinghausen","appeared":[],"gone":["LH-G 44"],"total":29}
+{"at":"2026-12-10T21:56:52.962Z","target":"Auto Lüdinghausen","appeared":[],"gone":["LH-M 35"],"total":28}
+{"at":"2026-12-10T21:57:02.523Z","target":"Motorrad Lüdinghausen","appeared":[],"gone":["LH-M 35"],"total":28}
